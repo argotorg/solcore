@@ -329,6 +329,8 @@ cases =
       runTestForFile "asm-match-tuple-write-read.sol" caseFolder,
       runTestForFile "bal.sol" caseFolder,
       runTestExpectingFailure "BadInstance.sol" caseFolder,
+      runTestExpectingFailure "instance-missing-superclass-fail.sol" caseFolder,
+      runTestForFile "instance-superclass-ok.sol" caseFolder,
       runTestForFile "BoolNot.sol" caseFolder,
       runTestForFile "two-contracts-same-method.sol" caseFolder,
       runTestForFile "top-level-and-contract-fn.sol" caseFolder,
